@@ -22,53 +22,75 @@ Select **Sketch > Create Sketch**.
 
 ### Step 2: Select the sketch plane
 
-Select the **Front (XZ) plane**.
+Select the plane that matches the base view in the supplied drawing.
 
-### Step 3: Create the base rectangle
+### Step 3: Draw the base profile
 
-1. Select **Sketch > Rectangle > Center Rectangle**.
-2. Place the rectangle centre at the origin.
-3. Set the width to **100 mm** and the height to **60 mm**.
-4. Finish the sketch.
+Use the **Line** and **Rectangle** sketch tools to draw the base profile. Set the dimensions to match the drawing (100 mm × 60 mm), then finish the sketch.
+
+![Fusion 360 sketch tools](assets/knethran-step-01.png)
+
+![Line tool](assets/knethran-step-04.png)
 
 ### Step 4: Extrude the base
 
-1. Select **Extrude** and select the rectangle sketch.
-2. Set the extrusion distance to **30 mm**.
-3. Confirm the operation.
+Select the base profile and use **Extrude** to give the body its depth shown in the drawing. Confirm the feature.
 
-### Step 5: Start a sketch on the front face
+![Extrude tool](assets/knethran-step-07.png)
 
-Select **Sketch > Create Sketch**, then select the front face of the rectangular block.
+### Step 5: Sketch the circular front feature
 
-### Step 6: Create the circular feature
+Create a sketch on the front face. Use **Circle > Center Diameter Circle**, place the circle at the specified centre, and set its diameter to **50 mm**.
 
-1. Select **Sketch > Circle > Center Diameter Circle**.
-2. Place the circle centre at the face origin.
-3. Set the diameter to **50 mm** to match the drawing.
-4. Finish the sketch.
+![Circle tool](assets/knethran-step-05.png)
 
-### Step 7: Extrude the circle
+### Step 6: Extrude the circular feature
 
-1. Select **Extrude** and select the circle sketch.
-2. Set the extrusion distance to **20 mm**.
-3. Confirm the operation.
+Select the circle profile and extrude it outward by the amount shown in the drawing. Confirm the feature.
 
-### Step 8: Start a sketch on the top face
+### Step 7: Add the upper features
 
-Select **Sketch > Create Sketch**, then select the top face of the rectangular block.
+Create sketches on the top face. Use the **Line**, **Rectangle**, and **Circle** tools to draw the raised block, small square, inclined profile, and circular feature according to the supplied dimensions.
 
-### Step 9: Add the top details
+### Step 8: Edit and constrain the sketches
 
-Use the Line and Rectangle tools to draw the projected details shown in the isometric drawing, then finish the sketch.
+Use the sketch modify tools, such as **Trim**, **Mirror**, or **Move/Copy**, as needed to clean up the profiles. Apply the required constraints, including **Tangent** where curved edges meet.
 
-### Step 10: Extrude the top details
+![Fusion 360 sketch modify tools](assets/knethran-step-02.png)
 
-Select the top-detail sketch, set the extrusion direction and distance to match the drawing, and confirm the feature.
+![Fusion 360 sketch constraints](assets/knethran-step-03.png)
 
-### Step 11: Review the model
+### Step 9: Apply dimensions
 
-Check the model against the supplied drawing and save the Fusion 360 design.
+Use **Sketch Dimension** to add the dimensions from the drawing and check that the profiles are aligned.
+
+![Sketch dimension tool](assets/knethran-step-06.png)
+
+### Step 10: Extrude the upper profiles
+
+Extrude the raised top profiles to the heights shown in the drawing. Use separate features where needed so each raised shape has the correct height.
+
+### Step 11: Finish the sketch and review the model
+
+Select **Finish Sketch**, then orbit the model and compare it with the isometric drawing. Save the Fusion 360 design.
+
+![Finish Sketch](assets/knethran-step-08.png)
+
+### Step 12: Create a drawing sheet
+
+Switch to **Drawing > From Design** to create a drawing from the completed model.
+
+![Drawing workspace menu](assets/knethran-step-09.png)
+
+Choose the manual drawing option, use the ISO standard and millimetres, set the sheet size, and confirm.
+
+![Create drawing settings](assets/knethran-step-10.png)
+
+### Step 13: Add drawing dimensions
+
+Arrange the required views and use the **Dimension** tools to annotate the drawing with the dimensions from the supplied sketch.
+
+![Drawing dimension tools](assets/knethran-step-11.png)
 
 ## INPUT
 
